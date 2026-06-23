@@ -1,3 +1,4 @@
+# 这是一个手写数字识别的程序，使用了PyTorch和Pygame库。程序首先加载MNIST数据集，训练一个卷积神经网络模型，然后通过Pygame提供的绘图界面让用户手写数字，并将手写的数字图像传入训练好的模型进行识别，最后输出识别结果。
 import torch
 from torch import nn
 from torch.utils.data import DataLoader
