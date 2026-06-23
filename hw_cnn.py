@@ -1,3 +1,4 @@
+# 这是利用PyTorch框架实现的一个卷积神经网络（CNN）模型，用于识别手写数字。该代码包括数据集加载、模型定义、训练和测试过程，以及一个简单的图形界面，允许用户手写数字并进行识别。
 import torch
 from torch import nn
 from torch.utils.data import DataLoader
